@@ -18,7 +18,7 @@ namespace StreamSphere
 
             foreach (var t in title)
             {
-                Console.WriteLine($"Movies : {t.Title}");
+                Console.WriteLine($"Movies : {t.MovieId} {t.Title}");
             }
 
             Console.WriteLine("-------------------------------");
@@ -26,9 +26,9 @@ namespace StreamSphere
 
             foreach (var s in seriesTitle)
             {
-                Console.WriteLine($"Series : {s.Title}");
+                Console.WriteLine($"Series : {s.SeriesId} {s.Title}");
             }
-            Console.WriteLine("----------------------------------");
+            Console.WriteLine("---------------------------------");
         }
 
         public void GetMovieTitle()
@@ -70,7 +70,20 @@ namespace StreamSphere
             //var filteredMovies = context.Movies.ToList();
             //var filteredMovies = context.Movies.OrderBy(Movie => Movie.ReleaseDate).ToList();
 
-            var filteredMovies = context.Movies.Where(Movie => Movie.GenreId == 2).ToList();
+            var genre = context.Genres.ToList();
+
+            foreach(var g in genre)
+            {
+                Console.WriteLine($"{g.GenreId}. {g.Category}");
+            }
+
+            Console.WriteLine("Vilken genre väljer du?????????");
+
+            int.TryParse(Console.ReadLine(), out int userInput);
+
+
+            var filteredMovies = context.Movies.Where(Movie => Movie.GenreId == userInput
+            ).ToList();
 
             foreach (var m in filteredMovies)
             {
