@@ -20,7 +20,7 @@ namespace StreamSphere
      .AddRow("[green]1. Titlar[/]", "Visa alla titlar")
      .AddRow("[green]2. Serier[/]", "Visa alla serier")
      .AddRow("[green]3. Filmer[/]", "Visa alla filmer")
-     .AddRow("[green]4. SKådespelare[/]", "Visa alla skådespelare")
+     .AddRow("[green]4. Skådespelare[/]", "Visa alla skådespelare")
      .AddRow("[green]5. Filtera[/]", "Filtera titlar")
     .AddRow("[red]6. Avsluta[/]", "");
                 AnsiConsole.Write(table);
@@ -61,7 +61,7 @@ namespace StreamSphere
                         break;
 
                     default:
-                        Console.WriteLine("Felaktig inamtning");
+                        AnsiConsole.MarkupLine("[bold red]Felaktig inmatning[/]");
                         break;
                 }
             }
