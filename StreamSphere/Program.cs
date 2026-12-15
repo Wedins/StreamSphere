@@ -6,9 +6,7 @@ namespace StreamSphere
     {
         static void Main(string[] args)
         {
-            using var context = new StreamSphereDbContext();
             Menu menu = new Menu();
-            GetTitle getTitle = new GetTitle();
 
             menu.ShowMainMenu();
         }

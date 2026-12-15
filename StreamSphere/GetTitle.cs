@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using Spectre.Console;
 using StreamSphere.Data;
 using StreamSphere.Models;
 using System;
@@ -18,7 +19,7 @@ namespace StreamSphere
 
             foreach (var t in title)
             {
-                Console.WriteLine($"Movies : {t.MovieId} {t.Title}");
+                AnsiConsole.MarkupLine($"[bold green]Movies : {t.MovieId} {t.Title}[/]");
             }
 
             Console.WriteLine("-------------------------------");
@@ -73,7 +74,7 @@ namespace StreamSphere
                 Console.WriteLine($"{g.GenreId}. {g.Category}");
             }
 
-            Console.WriteLine("Vilken genre väljer du?????????");
+            Console.WriteLine("Vänligen välj en genre");
 
             int.TryParse(Console.ReadLine(), out int userInput);
 
