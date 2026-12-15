@@ -30,7 +30,6 @@ namespace StreamSphere
             }
             Console.WriteLine("---------------------------------");
         }
-
         public void GetMovieTitle()
         {
             using var context = new StreamSphereDbContext();
@@ -58,7 +57,7 @@ namespace StreamSphere
 
             var actor = context.Actors.ToList();
 
-            foreach(var a in actor)
+            foreach (var a in actor)
             {
                 Console.WriteLine($"Actors : {a.FirstName} {a.LastName}");
             }
@@ -69,7 +68,7 @@ namespace StreamSphere
 
             var genre = context.Genres.ToList();
 
-            foreach(var g in genre)
+            foreach (var g in genre)
             {
                 Console.WriteLine($"{g.GenreId}. {g.Category}");
             }
@@ -85,6 +84,5 @@ namespace StreamSphere
                 Console.WriteLine(m.Title);
             }
         }
-
     }
 }
