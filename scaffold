@@ -1,0 +1,2 @@
+          
+scaffold-DbContext "Data Source=localhost\MSSQLSERVER02; Database=NorthWindDB; Integrated Security=True; Trust Server Certificate=True;" Microsoft.EntityFrameWorkCore.SqlServer -OutputDir Models -ContextDir Data -Context NorthWindDbContext
