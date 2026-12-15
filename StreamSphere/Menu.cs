@@ -10,17 +10,10 @@ namespace StreamSphere
     {
         GetTitle getTitle = new GetTitle();
         bool isRunning = true;
-
         public void ShowMainMenu()
         {
             while (isRunning)
             {
-                //Console.WriteLine("\n1. Visa alla titlar" +
-                //    "\n2. Visa serier" +
-                //    "\n3. Visa filmer" +
-                //    "\n4. Visa skådespelare " +
-                //    "\n5. Avsluta");
-
                 var table = new Table()
      .AddColumn("StreamSphere")
      .AddColumn("Hollywood")
