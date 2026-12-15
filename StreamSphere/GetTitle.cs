@@ -67,9 +67,6 @@ namespace StreamSphere
         {
             using var context = new StreamSphereDbContext();
 
-            //var filteredMovies = context.Movies.ToList();
-            //var filteredMovies = context.Movies.OrderBy(Movie => Movie.ReleaseDate).ToList();
-
             var genre = context.Genres.ToList();
 
             foreach(var g in genre)
@@ -81,9 +78,7 @@ namespace StreamSphere
 
             int.TryParse(Console.ReadLine(), out int userInput);
 
-
-            var filteredMovies = context.Movies.Where(Movie => Movie.GenreId == userInput
-            ).ToList();
+            var filteredMovies = context.Movies.Where(Movie => Movie.GenreId == userInput).ToList();
 
             foreach (var m in filteredMovies)
             {
