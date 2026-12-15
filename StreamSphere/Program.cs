@@ -12,6 +12,7 @@ namespace StreamSphere
 
             menu.ShowMainMenu();
 
+            //getTitle.FilterTitle();
             //getTitle.GetAllTitles();
             //getTitle.FilterTitle();
             //getTitle.GetActor();
