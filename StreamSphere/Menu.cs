@@ -16,7 +16,7 @@ namespace StreamSphere
             {
                 var table = new Table()
      .AddColumn("StreamSphere")
-     .AddColumn("Hollywood")
+     .AddColumn("")
      .AddRow("[green]1. Titlar[/]", "Visa alla titlar")
      .AddRow("[green]2. Serier[/]", "Visa alla serier")
      .AddRow("[green]3. Filmer[/]", "Visa alla filmer")
@@ -34,25 +34,31 @@ namespace StreamSphere
                     case 1:
                         getTitle.GetAllTitles();
                         Console.ReadKey();
+                        Console.Clear();
                         break;
 
                     case 2:
                         getTitle.GetSerieTitle();
                         Console.ReadKey();
+                        Console.Clear();
                         break;
 
                     case 3:
                         getTitle.GetMovieTitle();
                         Console.ReadKey();
+                        Console.Clear();
                         break;
 
                     case 4:
                         getTitle.GetActor();
                         Console.ReadKey();
+                        Console.Clear();
                         break;
 
                     case 5:
                         getTitle.FilterTitle();
+                        Console.ReadKey();
+                        Console.Clear();
                         break;
 
                     case 6:
