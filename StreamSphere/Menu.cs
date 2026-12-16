@@ -8,7 +8,7 @@ namespace StreamSphere
 {
     internal class Menu
     {
-        GetTitle getTitle = new GetTitle();
+        Title getTitle = new Title();
         bool isRunning = true;
         public void ShowMainMenu()
         {

@@ -9,7 +9,7 @@ using System.Threading.Channels;
 
 namespace StreamSphere
 {
-    internal class GetTitle
+    internal class Title
     {
         public void GetAllTitles()
         {
